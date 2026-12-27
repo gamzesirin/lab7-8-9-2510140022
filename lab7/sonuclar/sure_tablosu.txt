@@ -1,0 +1,12 @@
+kart: Raspberry Pi 4 Model B Rev 1.2
+isletim sistemi: Debian GNU/Linux 13 (trixie)
+python: 3.13.5 | onnxruntime: 1.32.0
+sicaklik (baslangic): temp=51.1'C | throttled=0x0
+resim: kitap.jpeg | on isleme suresi: 499.7 ms
+
+thread  ortalama   medyan      p95  en buyuk   (ms, N=100)
+     1     119.1    119.2    119.6     120.5
+     2      69.5     69.5     69.7      70.6
+     4      50.7     50.6     50.9      52.9
+
+sicaklik (bitis): temp=58.9'C | throttled=0x0

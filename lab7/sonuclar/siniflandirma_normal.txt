@@ -1,0 +1,27 @@
+model: mobilenetv2-12.onnx | giris: input ['batch_size', 3, 224, 224] | on isleme: normal
+
+kablo.jpeg  (66.0 ms)
+  0.161  n04228054 ski
+  0.098  n04040759 radiator
+  0.089  n03710193 mailbox, letter box
+
+kalem.jpeg  (51.2 ms)
+  0.282  n04376876 syringe
+  0.161  n02783161 ballpoint, ballpoint pen, ballpen, Biro
+  0.158  n04367480 swab, swob, mop
+
+kitap.jpeg  (50.2 ms)
+  0.216  n03710193 mailbox, letter box
+  0.114  n06794110 street sign
+  0.097  n02747177 ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin
+
+mouse.jpeg  (50.2 ms)
+  0.259  n03793489 mouse, computer mouse
+  0.109  n04074963 remote control, remote
+  0.099  n04372370 switch, electric switch, electrical switch
+
+toka.jpeg  (49.9 ms)
+  0.264  n04208210 shovel
+  0.058  n04252225 snowplow, snowplough
+  0.043  n06874185 traffic light, traffic signal, stoplight
+

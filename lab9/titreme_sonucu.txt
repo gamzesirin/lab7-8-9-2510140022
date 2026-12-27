@@ -1,0 +1,6 @@
+kayit          pencere  ham yanlis  ham LED degisimi  kararli yanlis  kararli LED degisimi
+daire               59           1                 0               0                     0
+durgun              59           0                 0               0                     0
+sallama             59           2                 2               0                     1
+yukari_asagi        59           1                 0               0                     0
+toplam             236           4                 2               0                     1

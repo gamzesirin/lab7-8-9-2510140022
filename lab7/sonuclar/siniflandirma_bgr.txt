@@ -1,0 +1,27 @@
+model: mobilenetv2-12.onnx | giris: input ['batch_size', 3, 224, 224] | on isleme: bgr
+
+kablo.jpeg  (54.5 ms)
+  0.216  n03891251 park bench
+  0.193  n03017168 chime, bell, gong
+  0.116  n03355925 flagpole, flagstaff
+
+kalem.jpeg  (50.5 ms)
+  0.206  n04376876 syringe
+  0.206  n03388183 fountain pen
+  0.090  n02783161 ballpoint, ballpoint pen, ballpen, Biro
+
+kitap.jpeg  (49.9 ms)
+  0.143  n04525305 vending machine
+  0.121  n02840245 binder, ring-binder
+  0.074  n02977058 cash machine, cash dispenser, automated teller machine, automatic teller machine, automated teller, automatic teller, ATM
+
+mouse.jpeg  (50.2 ms)
+  0.321  n03793489 mouse, computer mouse
+  0.134  n04372370 switch, electric switch, electrical switch
+  0.117  n02692877 airship, dirigible
+
+toka.jpeg  (49.9 ms)
+  0.201  n06874185 traffic light, traffic signal, stoplight
+  0.177  n02843684 birdhouse
+  0.080  n02782093 balloon
+

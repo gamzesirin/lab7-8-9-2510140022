@@ -1,0 +1,27 @@
+model: mobilenetv2-12.onnx | giris: input ['batch_size', 3, 224, 224] | on isleme: normsuz
+
+kablo.jpeg  (54.1 ms)
+  0.193  n04265275 space heater
+  0.104  n03485794 handkerchief, hankie, hanky, hankey
+  0.098  n03903868 pedestal, plinth, footstall
+
+kalem.jpeg  (50.4 ms)
+  0.136  n04592741 wing
+  0.108  n04493381 tub, vat
+  0.092  n03658185 letter opener, paper knife, paperknife
+
+kitap.jpeg  (49.6 ms)
+  0.452  n03291819 envelope
+  0.222  n02971356 carton
+  0.084  n02840245 binder, ring-binder
+
+mouse.jpeg  (49.7 ms)
+  0.468  n03793489 mouse, computer mouse
+  0.127  n04074963 remote control, remote
+  0.088  n04009552 projector
+
+toka.jpeg  (49.4 ms)
+  0.095  n03888257 parachute, chute
+  0.073  n02843684 birdhouse
+  0.067  n02233338 cockroach, roach
+
